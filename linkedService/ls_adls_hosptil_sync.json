@@ -1,0 +1,10 @@
+{
+	"name": "ls_adls_hosptil_sync",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://hospitalsync.dfs.core.windows.net/"
+		}
+	}
+}
