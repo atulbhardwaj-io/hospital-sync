@@ -1,0 +1,10 @@
+{
+	"name": "testing",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://hospitalsync.vault.azure.net/"
+		}
+	}
+}
