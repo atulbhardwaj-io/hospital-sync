@@ -1,0 +1,23 @@
+{
+	"name": "LS_AzureSqlDatabase",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "hospitalserver.database.windows.net",
+			"database": "sql-db-hospital",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "ATUL",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "testing",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "hospitaldb-sync"
+			}
+		}
+	}
+}
